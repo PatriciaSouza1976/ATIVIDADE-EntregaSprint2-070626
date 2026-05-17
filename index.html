@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpCash - Tags e Etiquetas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <h1><i class="fa-solid fa-tags"></i> Tags e Etiquetas</h1>
+
+        <p class="subtitle">
+            Organize receitas e despesas utilizando tags personalizadas.
+        </p>
+    </header>
+
+    <!-- Área de criação -->
+    <section class="create-tag">
+
+     <label for="input-tag">Nova tag</label>
+
+<input 
+    type="text" 
+    id="input-tag" 
+    placeholder="Digite uma nova tag..."
+>
+
+        <button id="btn-add-tag">
+            <i class="fa-solid fa-plus"></i>
+            Adicionar
+        </button>
+
+    </section>
+
+    <!-- Área das tags -->
+    <section class="tags-area">
+
+        <h2 id="titulo-tags">Minhas Tags (0)</h2>
+
+        <input
+    type="text"
+    id="pesquisa-tag"
+    placeholder="Pesquisar tag..."
+>
+
+        <div id="lista-tags" class="tags-list">
+
+            <!-- Tags serão criadas via JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- Tabela -->
+    <section class="table-section">
+
+        <h2>Exemplo de Uso</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Categoria</th>
+                    <th>Tags</th>
+                    <th>Valor</th>
+                    <th>Data</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Restaurante</td>
+                    <td>#férias #riodejaneiro</td>
+                    <td>R$ 120,00</td>
+                    <td>10/05</td>
+                </tr>
+
+                <tr>
+                    <td>Viagem</td>
+                    <td>#uber #viagem</td>
+                    <td>R$ 35,50</td>
+                    <td>10/05</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+</div>
+
+</body>
+
+<script src="js/tags.js"></script>
+</html>
